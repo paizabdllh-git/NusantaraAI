@@ -1,5 +1,5 @@
 // Ganti dengan API Key Google Gemini Anda dari Google AI Studio
-const GEMINI_API_KEY = "MASUKKAN_API_KEY_GEMINI_ANDA_DI_SINI";
+const GEMINI_API_KEY = "AQ.Ab8RN6Kxat0ZFrRpbK0sOkdogqtWVauqG2koRSqaGjYVTiMfFA";
 
 // Daftar model dengan fallback otomatis jika salah satu sedang padat
 const MODELS = [
