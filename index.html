@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NusantaraAI - Asisten Pintar Sehari-hari</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="logo-icon">✦</div>
+          <span>NusantaraAI</span>
+        </div>
+        <button id="new-chat-btn" class="new-chat-btn">+ Obrolan Baru</button>
+      </div>
+
+      <div class="mode-section">
+        <p class="section-label">MODE ASISTEN</p>
+        <div class="mode-list" id="mode-list">
+          <button class="mode-btn active" data-mode="umum">🌟 Asisten Umum</button>
+          <button class="mode-btn" data-mode="produktivitas">📅 Jadwal & Produktivitas</button>
+          <button class="mode-btn" data-mode="masak">🍳 Ide Masak & Resep</button>
+          <button class="mode-btn" data-mode="penulis">✉️ Penulis Email & Pesan</button>
+          <button class="mode-btn" data-mode="tutor">📚 Tutor & Ringkasan</button>
+        </div>
+      </div>
+
+      <div class="history-section">
+        <p class="section-label">RIWAYAT SESI</p>
+        <div class="history-list" id="history-list"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="footer-btn">🌙 Mode Gelap</button>
+        <button id="clear-history-btn" class="footer-btn danger">🗑️ Hapus Semua</button>
+      </div>
+    </aside>
+
+    <!-- Area Utama -->
+    <main class="main-chat">
+      <header class="chat-header">
+        <button id="menu-toggle" class="menu-toggle">☰</button>
+        <div class="header-info">
+          <h2 id="current-mode-title">🌟 Asisten Umum</h2>
+          <span class="status-badge">Siap membantu aktivitas harian Anda</span>
+        </div>
+      </header>
+
+      <!-- Container Pesan -->
+      <div class="messages-container" id="messages-container">
+        <div class="welcome-screen" id="welcome-screen">
+          <h1>Halo! Ada yang bisa dibantu hari ini?</h1>
+          <p>Pilih mode asisten di samping atau klik salah satu ide cepat di bawah ini:</p>
+          <div class="quick-prompts" id="quick-prompts"></div>
+        </div>
+      </div>
+
+      <!-- Area Input -->
+      <div class="input-wrapper">
+        <form id="chat-form" class="chat-form">
+          <textarea
+            id="user-input"
+            rows="1"
+            placeholder="Ketik pertanyaan, tugas, atau ide Anda di sini..."
+            required
+          ></textarea>
+          <button type="submit" id="send-btn" title="Kirim Pesan">➤</button>
+        </form>
+        <p class="disclaimer">NusantaraAI dapat membuat kesalahan. Periksa kembali informasi penting.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
